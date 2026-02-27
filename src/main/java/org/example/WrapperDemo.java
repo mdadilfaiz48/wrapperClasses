@@ -2,15 +2,15 @@ package org.example;
 
 public class WrapperDemo {
     public static void main(String[] args) {
-    //   Integer I1 = new Integer(10);
+        //   Integer I1 = new Integer(10);
 //       Integer I2 = new Integer(10);
 
-     //   System.out.println(I1==I2);
+        //   System.out.println(I1==I2);
 
 //  better recommended to use value of method instead of constructor.***********************************
-       // Integer I3 = Integer.valueOf(10);
-       // Integer I4 = Integer.valueOf(10);
-      //  System.out.println(I3==I4);
+        // Integer I3 = Integer.valueOf(10);
+        // Integer I4 = Integer.valueOf(10);
+        //  System.out.println(I3==I4);
 
 //        Float I = Float.valueOf(130);
 //        System.out.println(I.byteValue());// these method applicable for all wrapper classes
@@ -30,7 +30,7 @@ public class WrapperDemo {
 //        boolean b = B.booleanValue();
 //        System.out.println(b);
 //
-         //******************** parseXxx() method **************************
+        //******************** parseXxx() method **************************
 //            int i = Integer.parseInt("10");
 //            double d = Double.parseDouble("10.5");
 //            boolean b = Boolean.parseBoolean("true");
@@ -58,13 +58,29 @@ public class WrapperDemo {
 //        System.out.println(I1+"------------"+I2);
 //        Integer I3 = new Integer("ten");// NumberFormatException
 
-        Boolean x = new Boolean("yes");
-        Boolean y = new Boolean("no");
-        System.out.println(x);
-        System.out.println(y);
-        System.out.println(x.equals(y));
+//        Boolean x = new Boolean("yes");
+//        Boolean y = new Boolean("no");
+//        System.out.println(x);
+//        System.out.println(y);
+//        System.out.println(x.equals(y));
 
-  }
+         //********************** utility method in java****************************
+//          1.valueOf();
+//          2.toString();
+//          3.xxvalue();
+//          4.parsexxx();
+
+
+        // *********************wrapper classes in java**************************
+         // wrapper class uses-----> If I want to convert primitive value to object then we should go for wrapper class Object
+//           1.Integer
+//            2.Character
+//            3.Float
+//            4.Double
+//            5.Long
+//            6.Boolean
+//            7.Byte
+    }
 
 }
 
